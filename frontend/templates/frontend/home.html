@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inicio</title>
+    <link rel="stylesheet" href="{% static 'CSS/estilos.css' %}">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="{% url 'home' %}">Inicio</a></li>
+        <li><a href="{% url 'contacto' %}">Contacto</a></li>
+    </ul>
+</nav>
+
+<div class="contenido">
+    <h1>Bienvenido a mi Página de Tecnología PipeStore</h1>
+    <p>Explorando el mundo digital</p>
+</div>
+
+</body>
+</html>
